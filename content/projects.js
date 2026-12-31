@@ -97,8 +97,44 @@ const brochurePhotoSeries = (slug, title, count, portraitImageNumbers = [], excl
   });
 };
 
+const saintworksPhotos = [
+  ["01", 2000, 1334, "남산룸 천장 꽃 설치와 버진로드", "Namsan Room aisle beneath a hanging floral ceiling"],
+  ["02", 2000, 1334, "남산룸 단상의 줄 장식과 꽃", "Namsan Room stage with hanging strands and flowers"],
+  ["03", 2000, 1334, "남산룸 단상의 원형 꽃 아치", "Circular floral arch on the Namsan Room stage"],
+  ["04", 2000, 1334, "남산룸 벚나무 사이의 버진로드", "Namsan Room aisle framed by cherry branches"],
+  ["05", 2000, 1334, "남산룸 드레이프와 초록 소재 단상", "Namsan Room stage with drapery and greenery"],
+  ["06", 2000, 1334, "남산룸 흰 꽃 버진로드", "White floral aisle in the Namsan Room"],
+  ["07", 2000, 1334, "남산룸 흰 드레이프 단상", "Namsan Room stage with white drapery"],
+  ["08", 2000, 1334, "로비 원형 테이블의 꽃 장식", "Floral arrangement on a round lobby table"],
+  ["09", 2000, 1334, "워터폴 가든의 야외 연회 자리", "Outdoor reception at the Waterfall Garden"],
+  ["10", 2000, 1334, "나무에 매단 분홍 장식", "Pink hanging pieces in the trees"],
+  ["11", 2000, 1334, "워터폴 가든의 예식 자리", "Ceremony seating at the Waterfall Garden"],
+  ["12", 2000, 1334, "그랜드 볼룸 전경", "Grand Ballroom overview"],
+  ["13", 2000, 1334, "그랜드 볼룸의 샹들리에와 버진로드", "Grand Ballroom aisle with chandeliers"],
+  ["14", 2000, 1334, "그랜드 볼룸 무대의 조명 장식", "Grand Ballroom stage with hanging lights"],
+  ["15", 1440, 1800, "안스리움과 흰 꽃", "Anthurium and white flowers"],
+  ["16", 1350, 1800, "어두운 볼룸의 테이블 센터피스", "Table centrepiece in a dark ballroom"],
+  ["17", 1440, 1800, "회색 화기의 흰 꽃 어레인지먼트", "White arrangement in a grey vessel"],
+  ["18", 1440, 1800, "유리 화기의 꽃 어레인지먼트", "Arrangement in a glass bowl"],
+  ["19", 1440, 1800, "크리스털 화기의 테이블 꽃", "Table flowers in a crystal bowl"],
+  ["20", 1440, 1800, "유리병의 분홍 튤립", "Pink tulips in a glass vase"],
+].map(([number, width, height, ko, en]) => ({
+  src: `assets/portfolio-2026/saintworks-${number}.webp`,
+  width,
+  height,
+  crop: "default",
+  alt: { ko, en },
+  aspect: width >= height ? "landscape" : "portrait",
+}));
+
 window.BROCHURE_PHOTOGRAPHY_PORTFOLIO = {
   projects: [
+    {
+      key: "saintworks",
+      title: { ko: "Saintworks", en: "Saintworks" },
+      type: { ko: "데코레이션 사진", en: "Decoration Photography" },
+      images: saintworksPhotos,
+    },
     {
       key: "builddweller-29cm",
       title: { ko: "Builddweller × 29CM", en: "Builddweller × 29CM" },

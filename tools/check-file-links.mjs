@@ -30,7 +30,7 @@ vm.runInNewContext(await readFile(path.join(root, 'content/projects.js'), 'utf8'
 const videos = context.window.MOVING_IMAGE_PORTFOLIO.projects;
 const photographs = context.window.BROCHURE_PHOTOGRAPHY_PORTFOLIO.projects;
 assert.equal(videos.length, 2);
-assert.equal(photographs.length, 7);
+assert.equal(photographs.length, 8);
 assert.ok(!videos.some(project => project.key === 'national-museum-annals-2025'));
 async function checkProjectValues(value) {
   if (typeof value === 'string' && value.startsWith('assets/')) await check(value);
