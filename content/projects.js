@@ -200,6 +200,27 @@ window.BROCHURE_PHOTOGRAPHY_PORTFOLIO = {
 window.MOVING_IMAGE_PORTFOLIO = {
   projects: [
     {
+      key: "builddweller-short-film-2026",
+      title: { ko: "Builddweller", en: "Builddweller" },
+      type: { ko: "숏폼 필름 · 2026", en: "Short-Form Film · 2026" },
+      href: "https://www.youtube.com/shorts/kAGEfvEhUkU",
+      image: {
+        src: "assets/brochure-portfolio/builddweller-short-film-cover.jpg",
+        alt: { ko: "Builddweller 숏폼 영상의 파츠, 집기, 공간 장면", en: "Parts, furniture and a room from the Builddweller short-form film" },
+      },
+    },
+    {
+      key: "olectronica-studio-2026",
+      title: { ko: "Olectronica Studio", en: "Olectronica Studio" },
+      type: { ko: "아티스트 스튜디오 필름 · 2026", en: "Artist Studio Film · 2026" },
+      href: "https://www.youtube.com/watch?v=U92-MEjVzZc",
+      image: {
+        src: "assets/video-stills/cropped/olectronica-studio-2026.jpg",
+        alt: { ko: "체육관을 쓰는 Olectronica 작업실 전경", en: "Wide view of Olectronica’s studio in a gymnasium" },
+      },
+      images: brochurePhotoSeries("olectronica-studio", { ko: "Olectronica Studio", en: "Olectronica Studio" }, 10),
+    },
+    {
       key: "hyundai-motorstudio-opening-2025",
       title: { ko: "Hyundai Motor Studio Seoul Opening Promotion", en: "Hyundai Motor Studio Seoul Opening Promotion" },
       type: { ko: "SNS 프로모션 필름 · 2025", en: "SNS Promotion Film · 2025" },
@@ -217,27 +238,6 @@ window.MOVING_IMAGE_PORTFOLIO = {
       image: {
         src: "assets/brochure-portfolio/hyundai-motorstudio-booktalk-03.jpg",
         alt: { ko: "리트레이스 매거진 북토크에서 스텔라를 둘러보는 관람객", en: "Visitors around a Hyundai Stellar at the RETRACE Magazine book talk" },
-      },
-    },
-    {
-      key: "olectronica-studio-2026",
-      title: { ko: "Olectronica Studio", en: "Olectronica Studio" },
-      type: { ko: "아티스트 스튜디오 필름 · 2026", en: "Artist Studio Film · 2026" },
-      href: "https://www.youtube.com/watch?v=U92-MEjVzZc",
-      image: {
-        src: "assets/video-stills/cropped/olectronica-studio-2026.jpg",
-        alt: { ko: "체육관을 쓰는 Olectronica 작업실 전경", en: "Wide view of Olectronica’s studio in a gymnasium" },
-      },
-      images: brochurePhotoSeries("olectronica-studio", { ko: "Olectronica Studio", en: "Olectronica Studio" }, 10),
-    },
-    {
-      key: "builddweller-short-film-2026",
-      title: { ko: "Builddweller", en: "Builddweller" },
-      type: { ko: "숏폼 필름 · 2026", en: "Short-Form Film · 2026" },
-      href: "https://www.youtube.com/shorts/kAGEfvEhUkU",
-      image: {
-        src: "assets/brochure-portfolio/builddweller-short-film-cover.jpg",
-        alt: { ko: "Builddweller 숏폼 영상의 파츠, 집기, 공간 장면", en: "Parts, furniture and a room from the Builddweller short-form film" },
       },
     },
   ],

@@ -11,10 +11,7 @@
   const movingImagePortfolio = Array.isArray(window.MOVING_IMAGE_PORTFOLIO?.projects)
     ? window.MOVING_IMAGE_PORTFOLIO.projects
     : [];
-  const museumMovingImagePortfolio = movingImagePortfolio.filter((project) => project.key.startsWith("national-"));
-  const nonMuseumMovingImagePortfolio = movingImagePortfolio.filter((project) => !project.key.startsWith("national-"));
-  const orderedMovingImagePortfolio = [...museumMovingImagePortfolio, ...nonMuseumMovingImagePortfolio]
-    .sort((first, second) => Number(second.key === "hyundai-motorstudio-opening-2025") - Number(first.key === "hyundai-motorstudio-opening-2025"));
+  const orderedMovingImagePortfolio = movingImagePortfolio;
   const brochureContact = [
     { name: "Heewon Jeong", role: "Director" },
     { name: "Jisu Kong", role: "Director" },
@@ -918,7 +915,7 @@
 
   const homePage = (c) => {
     const leadLines = Array.isArray(c.home.leadLines) ? c.home.leadLines : [c.home.lead];
-    const leadProject = orderedMovingImagePortfolio[0];
+    const leadProject = orderedMovingImagePortfolio.find((project) => project.key === "hyundai-motorstudio-opening-2025") || orderedMovingImagePortfolio[0];
     const portfolioPreview = leadProject.image.src;
     return `
       <main class="page page--home" id="main" tabindex="-1" aria-label="${c.pageNames.home}">
