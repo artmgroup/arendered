@@ -1547,20 +1547,37 @@
     const type = language === "ja"
       ? japaneseMovingTypes[project.key] || localizedProjectValue(project, "type")
       : localizedProjectValue(project, "type");
-    const imageAsset = project.image || {};
-    const mediaFitClass = imageAsset.fit === "contain" ? " media-frame--video-contain" : "";
+    // A project made of several films lists each one with its own name and link.
+    const films = project.films || [];
+    const media = (film, name) => {
+      const imageAsset = film.image || {};
+      const mediaFitClass = imageAsset.fit === "contain" ? " media-frame--video-contain" : "";
+      return `
+        <a class="portfolio-video-project__media media-frame media-frame--video${mediaFitClass}" href="${escapeHTML(film.href || "#")}" target="_blank" rel="noreferrer">
+          ${image({
+            src: imageAsset.src,
+            alt: localizedMediaAlt(imageAsset, name),
+          })}
+        </a>`;
+    };
+    const heading = films.length
+      ? escapeHTML(title)
+      : `<a href="${escapeHTML(project.href || "#")}" target="_blank" rel="noreferrer">${escapeHTML(title)}</a>`;
+    const body = films.length
+      ? `<div class="portfolio-video-project__films">${films
+          .map((film) => {
+            const name = localizedProjectValue(film, "title") || title;
+            return `<figure class="portfolio-video-project__film">${media(film, name)}<figcaption>${escapeHTML(name)}</figcaption></figure>`;
+          })
+          .join("")}</div>`
+      : media(project, title);
     return `
       <article class="portfolio-video-project" data-moving-image-project="${escapeHTML(project.key)}" aria-labelledby="video-${escapeHTML(project.key)}-title">
         <header class="portfolio-video-project__header">
           <p class="section-label">${escapeHTML(type)}</p>
-          <h3 id="video-${escapeHTML(project.key)}-title"><a href="${escapeHTML(project.href || "#")}" target="_blank" rel="noreferrer">${escapeHTML(title)}</a></h3>
+          <h3 id="video-${escapeHTML(project.key)}-title">${heading}</h3>
         </header>
-        <a class="portfolio-video-project__media media-frame media-frame--video${mediaFitClass}" href="${escapeHTML(project.href || "#")}" target="_blank" rel="noreferrer">
-          ${image({
-            src: imageAsset.src,
-            alt: localizedMediaAlt(imageAsset, title),
-          })}
-        </a>
+        ${body}
       </article>`;
   };
 
