@@ -192,6 +192,22 @@ window.MOVING_IMAGE_PORTFOLIO = {
       ],
     },
     {
+      key: "olectronica-studio-2026",
+      title: { ko: "Olectronica Studio", en: "Olectronica Studio" },
+      type: { ko: "아티스트 스튜디오 필름 · 2026", en: "Artist Studio Film · 2026" },
+      href: "https://www.youtube.com/watch?v=U92-MEjVzZc",
+      credits: [
+        { label: { ko: "촬영", en: "Film" }, value: "Kojima Naoto, Kong Jisu" },
+        { label: { ko: "사운드", en: "Sound" }, value: "Jeong Sewon" },
+      ],
+      image: {
+        src: "assets/brochure-portfolio/olectronica-studio-03.jpg",
+        alt: { ko: "위에서 본 Olectronica 작업실", en: "Olectronica’s studio seen from above" },
+      },
+      // Photo 03 is the film's cover, so the photographs below the film leave it out.
+      images: brochurePhotoSeries("olectronica-studio", { ko: "Olectronica Studio", en: "Olectronica Studio" }, 10, [], new Set([3])),
+    },
+    {
       key: "hyundai-motorstudio-christmas-mobility-town-2024",
       title: { ko: "Hyundai Motor Studio Christmas Mobility Town Project", en: "Hyundai Motor Studio Christmas Mobility Town Project" },
       type: { ko: "SNS 프로모션 필름 · 2024", en: "SNS Promotion Film · 2024" },
