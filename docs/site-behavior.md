@@ -6,7 +6,7 @@ Home, About, Works, Contact로 구성합니다. 데스크탑은 왼쪽 사이드
 
 Home은 테두리 없는 대표 이미지로 Works에 연결합니다. Works는 영상 2개와 사진 프로젝트 7개를 소개합니다. 영상 미리보기를 누르면 플레이어가 열리고, 사진은 갤러리에서 넘겨 볼 수 있습니다.
 
-한국어에서는 Works를 작업으로 표시합니다. 첫 영상과 Home 대표 이미지는 Hyundai Motor Studio Seoul Opening Promotion입니다.
+한국어에서는 Works를 작업으로 표시합니다. 첫 영상 프로젝트는 Hyundai Motor Studio Seoul이고 오프닝 영상과 북토크 영상을 함께 보여 줍니다. Home 대표 이미지는 오프닝 영상입니다.
 
 Contact는 디렉터 Heewon Jeong과 Jisu Kong, 이메일과 전화번호를 일반 텍스트로 표시합니다. 전화번호 표기는 +82 010 8807 1697입니다.
 
