@@ -1492,7 +1492,6 @@
 
   const japaneseMovingTypes = {
     "hyundai-motorstudio-opening-2025": "SNSプロモーションフィルム · 2025",
-    "hyundai-motorstudio-christmas-mobility-town-2024": "SNSプロモーションフィルム · 2024",
     "olectronica-studio-2026": "アーティストスタジオフィルム · 2026",
   };
 
