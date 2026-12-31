@@ -1491,15 +1491,8 @@
   };
 
   const japaneseMovingTypes = {
-    "qcells-brand-film-2023": "ブランドフィルム · 2023",
-    "house-of-shinsegae-brand-film-2025": "ブランドフィルム · 2025",
     "hyundai-motorstudio-opening-2025": "SNSプロモーションフィルム · 2025",
     "hyundai-motorstudio-christmas-mobility-town-2024": "SNSプロモーションフィルム · 2024",
-    "genesis-cheongju-opening-2025": "アート・建築フィルム · 2025",
-    "house-of-shinsegae-for-artist-2025": "アート・建築フィルム · 2025",
-    "national-palace-hwarot-2023": "ミュージアム展示フィルム · 2023",
-    "national-palace-hwarot-bridal-robes": "ミュージアム展示フィルム · 2023",
-    "national-palace-hwarot-prologue": "ミュージアム展示フィルム · 2023",
   };
 
   const localizedMediaAlt = (asset, fallback) => {
