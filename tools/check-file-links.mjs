@@ -29,7 +29,7 @@ const context = { window: {} };
 vm.runInNewContext(await readFile(path.join(root, 'content/projects.js'), 'utf8'), context);
 const videos = context.window.MOVING_IMAGE_PORTFOLIO.projects;
 const photographs = context.window.BROCHURE_PHOTOGRAPHY_PORTFOLIO.projects;
-assert.equal(videos.length, 12);
+assert.equal(videos.length, 9);
 assert.equal(photographs.length, 7);
 assert.ok(!videos.some(project => project.key === 'national-museum-annals-2025'));
 async function checkProjectValues(value) {
