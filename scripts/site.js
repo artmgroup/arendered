@@ -1492,6 +1492,7 @@
 
   const japaneseMovingTypes = {
     "hyundai-motorstudio-opening-2025": "SNSプロモーションフィルム · 2025",
+    "hyundai-motorstudio-booktalk-2025": "SNSプロモーションフィルム · 2025",
     "olectronica-studio-2026": "アーティストスタジオフィルム · 2026",
   };
 
@@ -1547,8 +1548,6 @@
     const type = language === "ja"
       ? japaneseMovingTypes[project.key] || localizedProjectValue(project, "type")
       : localizedProjectValue(project, "type");
-    // A project made of several films lists each one with its own name and link.
-    const films = project.films || [];
     const media = (film, name) => {
       const imageAsset = film.image || {};
       const mediaFitClass = imageAsset.fit === "contain" ? " media-frame--video-contain" : "";
@@ -1560,22 +1559,8 @@
           })}
         </a>`;
     };
-    const heading = films.length
-      ? escapeHTML(title)
-      : `<a href="${escapeHTML(project.href || "#")}" target="_blank" rel="noreferrer">${escapeHTML(title)}</a>`;
-    const body = films.length
-      ? `<div class="portfolio-video-project__films">${films
-          .map((film) => {
-            const name = localizedProjectValue(film, "title") || title;
-            return `<figure class="portfolio-video-project__film">${media(film, name)}<figcaption>${escapeHTML(name)}</figcaption></figure>`;
-          })
-          .join("")}</div>`
-      : media(project, title);
-    const credits = project.credits
-      ? `<dl class="portfolio-video-project__credits">${project.credits
-          .map((credit) => `<div><dt>${escapeHTML(localizedProjectValue(credit, "label"))}</dt><dd>${escapeHTML(credit.value)}</dd></div>`)
-          .join("")}</dl>`
-      : "";
+    const heading = `<a href="${escapeHTML(project.href || "#")}" target="_blank" rel="noreferrer">${escapeHTML(title)}</a>`;
+    const body = media(project, title);
     // Photographs that belong to a film sit under it as extra material.
     const photographs = project.images
       ? `<div class="portfolio-project__media-row">${project.images
@@ -1587,7 +1572,6 @@
         <header class="portfolio-video-project__header">
           <p class="section-label">${escapeHTML(type)}</p>
           <h3 id="video-${escapeHTML(project.key)}-title">${heading}</h3>
-          ${credits}
         </header>
         ${photographs ? `<div class="portfolio-project__media-groups">${body}${photographs}</div>` : body}
       </article>`;

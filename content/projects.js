@@ -201,41 +201,29 @@ window.MOVING_IMAGE_PORTFOLIO = {
   projects: [
     {
       key: "hyundai-motorstudio-opening-2025",
-      title: { ko: "Hyundai Motor Studio Seoul", en: "Hyundai Motor Studio Seoul" },
+      title: { ko: "Hyundai Motor Studio Seoul Opening Promotion", en: "Hyundai Motor Studio Seoul Opening Promotion" },
       type: { ko: "SNS 프로모션 필름 · 2025", en: "SNS Promotion Film · 2025" },
       href: "https://www.youtube.com/watch?v=sZ6OwEBDlIw",
       image: {
         src: "assets/video-stills/cropped/hyundai-motorstudio-opening-2025.png",
         alt: { ko: "Hyundai Motor Studio Seoul 오프닝 프로모션의 외관 스틸", en: "Exterior still from the Hyundai Motor Studio Seoul opening promotion" },
       },
-      films: [
-        {
-          title: { ko: "Opening Promotion", en: "Opening Promotion" },
-          href: "https://www.youtube.com/watch?v=sZ6OwEBDlIw",
-          image: {
-            src: "assets/video-stills/cropped/hyundai-motorstudio-opening-2025.png",
-            alt: { ko: "Hyundai Motor Studio Seoul 오프닝 프로모션의 외관 스틸", en: "Exterior still from the Hyundai Motor Studio Seoul opening promotion" },
-          },
-        },
-        {
-          title: { ko: "RETRACE Magazine Book Talk", en: "RETRACE Magazine Book Talk" },
-          href: "https://www.instagram.com/hyundai.motorstudio/reel/DQbIIAnCVrs/",
-          image: {
-            src: "assets/brochure-portfolio/hyundai-motorstudio-booktalk-03.jpg",
-            alt: { ko: "리트레이스 매거진 북토크에서 스텔라를 둘러보는 관람객", en: "Visitors around a Hyundai Stellar at the RETRACE Magazine book talk" },
-          },
-        },
-      ],
+    },
+    {
+      key: "hyundai-motorstudio-booktalk-2025",
+      title: { ko: "Hyundai Motor Studio Seoul RETRACE Magazine Book Talk", en: "Hyundai Motor Studio Seoul RETRACE Magazine Book Talk" },
+      type: { ko: "SNS 프로모션 필름 · 2025", en: "SNS Promotion Film · 2025" },
+      href: "https://www.instagram.com/hyundai.motorstudio/reel/DQbIIAnCVrs/",
+      image: {
+        src: "assets/brochure-portfolio/hyundai-motorstudio-booktalk-03.jpg",
+        alt: { ko: "리트레이스 매거진 북토크에서 스텔라를 둘러보는 관람객", en: "Visitors around a Hyundai Stellar at the RETRACE Magazine book talk" },
+      },
     },
     {
       key: "olectronica-studio-2026",
       title: { ko: "Olectronica Studio", en: "Olectronica Studio" },
       type: { ko: "아티스트 스튜디오 필름 · 2026", en: "Artist Studio Film · 2026" },
       href: "https://www.youtube.com/watch?v=U92-MEjVzZc",
-      credits: [
-        { label: { ko: "촬영", en: "Film" }, value: "Kojima Naoto, Kong Jisu" },
-        { label: { ko: "사운드", en: "Sound" }, value: "Jeong Sewon" },
-      ],
       image: {
         src: "assets/video-stills/cropped/olectronica-studio-2026.jpg",
         alt: { ko: "체육관을 쓰는 Olectronica 작업실 전경", en: "Wide view of Olectronica’s studio in a gymnasium" },
@@ -247,9 +235,6 @@ window.MOVING_IMAGE_PORTFOLIO = {
       title: { ko: "Builddweller", en: "Builddweller" },
       type: { ko: "숏폼 필름 · 2026", en: "Short-Form Film · 2026" },
       href: "https://www.youtube.com/shorts/kAGEfvEhUkU",
-      credits: [
-        { label: { ko: "디렉터", en: "Director" }, value: "Heewon Jeong, Jisu Kong" },
-      ],
       image: {
         src: "assets/brochure-portfolio/builddweller-short-film-cover.jpg",
         alt: { ko: "Builddweller 숏폼 영상의 파츠, 집기, 공간 장면", en: "Parts, furniture and a room from the Builddweller short-form film" },

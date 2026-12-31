@@ -381,12 +381,6 @@ html[lang="ja"] .page--home p:not(.section-label) { text-wrap: balance; }
 .portfolio-video-project__media { display: block; width: 100%; }
 .portfolio-video-project__media { border: 0; box-shadow: none; }
 .portfolio-video-project__media img { border: 0; }
-.portfolio-video-project__credits { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--space-1) var(--space-3); margin: var(--space-3) 0 0; color: var(--ink-soft); font-size: var(--type-nav); line-height: var(--leading-nav); }
-.portfolio-video-project__credits div { display: contents; }
-.portfolio-video-project__credits dt, .portfolio-video-project__credits dd { margin: 0; }
-.portfolio-video-project__films { display: grid; gap: var(--space-8); min-width: 0; }
-.portfolio-video-project__film { display: grid; gap: var(--space-3); margin: 0; }
-.portfolio-video-project__film figcaption { color: var(--ink-soft); font-size: var(--type-nav); line-height: var(--leading-nav); }
 .contact-profile__copy { max-width: 48ch; }
 .contact-profile__list { display: grid; gap: var(--space-3); margin: 0; padding: 0; list-style: none; }
 .contact-profile__list li { display: grid; grid-template-columns: max-content minmax(0, 1fr); align-items: baseline; column-gap: var(--space-3); color: var(--ink-soft); }
