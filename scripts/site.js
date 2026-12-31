@@ -1493,6 +1493,7 @@
   const japaneseMovingTypes = {
     "hyundai-motorstudio-opening-2025": "SNSプロモーションフィルム · 2025",
     "hyundai-motorstudio-christmas-mobility-town-2024": "SNSプロモーションフィルム · 2024",
+    "olectronica-studio-2026": "アーティストスタジオフィルム · 2026",
   };
 
   const localizedMediaAlt = (asset, fallback) => {
@@ -1571,13 +1572,25 @@
           })
           .join("")}</div>`
       : media(project, title);
+    const credits = project.credits
+      ? `<dl class="portfolio-video-project__credits">${project.credits
+          .map((credit) => `<div><dt>${escapeHTML(localizedProjectValue(credit, "label"))}</dt><dd>${escapeHTML(credit.value)}</dd></div>`)
+          .join("")}</dl>`
+      : "";
+    // Photographs that belong to a film sit under it as extra material.
+    const photographs = project.images
+      ? `<div class="portfolio-project__media-row portfolio-video-project__photographs">${project.images
+          .map((asset) => `<figure class="portfolio-media media-frame media-frame--video">${image({ src: asset.src, alt: localizedMediaAlt(asset, title) })}</figure>`)
+          .join("")}</div>`
+      : "";
     return `
       <article class="portfolio-video-project" data-moving-image-project="${escapeHTML(project.key)}" aria-labelledby="video-${escapeHTML(project.key)}-title">
         <header class="portfolio-video-project__header">
           <p class="section-label">${escapeHTML(type)}</p>
           <h3 id="video-${escapeHTML(project.key)}-title">${heading}</h3>
+          ${credits}
         </header>
-        ${body}
+        ${photographs ? `<div class="portfolio-project__media-groups">${body}${photographs}</div>` : body}
       </article>`;
   };
 
