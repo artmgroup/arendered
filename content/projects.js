@@ -182,16 +182,6 @@ window.MOVING_IMAGE_PORTFOLIO = {
       },
     },
     {
-      key: "hyundai-motorstudio-goyang-urc2-archive-film-2024",
-      title: { ko: "Hyundai Motor Studio Goyang × U-Ram Choe URC-2", en: "Hyundai Motor Studio Goyang × U-Ram Choe URC-2" },
-      type: { ko: "아카이브 필름 · 2024", en: "Archive Film · 2024" },
-      href: "https://www.youtube.com/watch?v=o39fCtQy7qA",
-      image: {
-        src: "assets/video-stills/cropped/hyundai-motorstudio-goyang-urc2-archive-film-2024.png?v=20260728-goyang-crop-1",
-        alt: { ko: "Hyundai Motor Studio Goyang × U-Ram Choe URC-2 아카이브 필름의 붉은 조각 스틸", en: "Red sculpture still from the Hyundai Motor Studio Goyang × U-Ram Choe URC-2 archive film" },
-      },
-    },
-    {
       key: "hyundai-motorstudio-opening-2025",
       title: { ko: "Hyundai Motor Studio Seoul Opening Promotion", en: "Hyundai Motor Studio Seoul Opening Promotion" },
       type: { ko: "SNS 프로모션 필름 · 2025", en: "SNS Promotion Film · 2025" },
@@ -239,26 +229,6 @@ window.MOVING_IMAGE_PORTFOLIO = {
       image: {
         src: "assets/video-stills/cropped/national-palace-hwarot-many-hands-owner.png",
         alt: { ko: "활옷을 만드는 장인의 실과 도구를 담은 전시 필름 스틸", en: "Still of threads and tools from the Blooming Hwarot exhibition film" },
-      },
-    },
-    {
-      key: "national-palace-gobaeseok",
-      title: { ko: "교배석", en: "Gyobaerye (Bowing ceremony)" },
-      type: { ko: "뮤지엄 전시 필름 · 2023", en: "Museum Exhibition Film · 2023" },
-      href: "https://youtu.be/0A93z7GgOcw",
-      image: {
-        src: "assets/video-stills/cropped/national-palace-gobaerye-owner.png",
-        alt: { ko: "국립고궁박물관 교배석의 자수 직물과 색실 스틸", en: "Embroidered textile and coloured thread still from Gyobaerye (Bowing ceremony)" },
-      },
-    },
-    {
-      key: "national-palace-hwarot-patterns",
-      title: { ko: "활옷문양 감상영상", en: "Hwarot Patterns" },
-      type: { ko: "뮤지엄 전시 필름 · 2023", en: "Museum Exhibition Film · 2023" },
-      href: "https://youtu.be/ynZCFkQmo54",
-      image: {
-        src: "assets/video-stills/cropped/national-palace-hwarot-patterns-owner.png",
-        alt: { ko: "검은 배경 위에 떠오르는 활옷 문양 입자 스틸", en: "Hwarot-pattern particle still against black" },
       },
     },
     {
