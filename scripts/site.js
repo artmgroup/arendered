@@ -153,10 +153,27 @@
     },
   };
 
+  // The theme lasts only as long as the tab: every new visit starts dark,
+  // and a choice made here carries across pages until the tab is closed.
+  const tabStorage = {
+    get(key, fallback) {
+      try {
+        return sessionStorage.getItem(key) || fallback;
+      } catch {
+        return fallback;
+      }
+    },
+    set(key, value) {
+      try {
+        sessionStorage.setItem(key, value);
+      } catch {}
+    },
+  };
+
   const supportedLanguages = new Set(["ko", "en"]);
   const storedLanguage = storage.get("arendered-language", "en");
   let language = supportedLanguages.has(storedLanguage) ? storedLanguage : "en";
-  let theme = storage.get("arendered-theme", "light") === "dark" ? "dark" : "light";
+  let theme = tabStorage.get("arendered-theme", "dark") === "light" ? "light" : "dark";
   let eventController;
   let sparkViewerModuleRequested = false;
   let playCanvasViewerModuleRequested = false;
@@ -1476,14 +1493,11 @@
   const japaneseMovingTypes = {
     "qcells-brand-film-2023": "ブランドフィルム · 2023",
     "house-of-shinsegae-brand-film-2025": "ブランドフィルム · 2025",
-    "hyundai-motorstudio-goyang-urc2-archive-film-2024": "アーカイブフィルム · 2024",
     "hyundai-motorstudio-opening-2025": "SNSプロモーションフィルム · 2025",
     "hyundai-motorstudio-christmas-mobility-town-2024": "SNSプロモーションフィルム · 2024",
     "genesis-cheongju-opening-2025": "アート・建築フィルム · 2025",
     "house-of-shinsegae-for-artist-2025": "アート・建築フィルム · 2025",
     "national-palace-hwarot-2023": "ミュージアム展示フィルム · 2023",
-    "national-palace-gobaeseok": "ミュージアム展示フィルム · 2023",
-    "national-palace-hwarot-patterns": "ミュージアム展示フィルム · 2023",
     "national-palace-hwarot-bridal-robes": "ミュージアム展示フィルム · 2023",
     "national-palace-hwarot-prologue": "ミュージアム展示フィルム · 2023",
   };
@@ -1996,7 +2010,7 @@
 
     themeButton.addEventListener("click", (event) => {
      theme = theme === "dark" ? "light" : "dark";
-     storage.set("arendered-theme", theme);
+     tabStorage.set("arendered-theme", theme);
       render(event.detail === 0 ? "theme" : undefined);
    });
 
