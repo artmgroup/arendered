@@ -113,12 +113,14 @@ window.BROCHURE_PHOTOGRAPHY_PORTFOLIO = {
       title: { ko: "Hyundai Motorstudio Seoul", en: "Hyundai Motorstudio Seoul" },
       type: { ko: "이벤트 사진", en: "Event Photography" },
       images: [
-        brochurePhoto("hyundai-motorstudio-seoul-01", { ko: "Hyundai Motorstudio Seoul", en: "Hyundai Motorstudio Seoul" }, 1, 6),
-        brochurePhoto("hyundai-motorstudio-seoul-02", { ko: "Hyundai Motorstudio Seoul", en: "Hyundai Motorstudio Seoul" }, 2, 6),
-        brochurePhoto("hyundai-motorstudio-seoul-03", { ko: "Hyundai Motorstudio Seoul", en: "Hyundai Motorstudio Seoul" }, 3, 6),
-        brochurePhoto("hyundai-motorstudio-seoul-03b", { ko: "Hyundai Motorstudio Seoul", en: "Hyundai Motorstudio Seoul" }, 4, 6),
-        brochurePhoto("hyundai-motorstudio-seoul-04", { ko: "Hyundai Motorstudio Seoul", en: "Hyundai Motorstudio Seoul" }, 5, 6),
-        brochurePhoto("hyundai-motorstudio-seoul-05", { ko: "Hyundai Motorstudio Seoul", en: "Hyundai Motorstudio Seoul" }, 6, 6),
+        brochurePhoto("hyundai-motorstudio-booktalk-01", { ko: "Hyundai Motorstudio Seoul 리트레이스 매거진 북토크", en: "Hyundai Motorstudio Seoul RETRACE Magazine book talk" }, 1, 8),
+        brochurePhoto("hyundai-motorstudio-booktalk-02", { ko: "Hyundai Motorstudio Seoul 리트레이스 매거진 북토크", en: "Hyundai Motorstudio Seoul RETRACE Magazine book talk" }, 2, 8),
+        brochurePhoto("hyundai-motorstudio-booktalk-03", { ko: "Hyundai Motorstudio Seoul 리트레이스 매거진 북토크", en: "Hyundai Motorstudio Seoul RETRACE Magazine book talk" }, 3, 8),
+        brochurePhoto("hyundai-motorstudio-booktalk-04", { ko: "Hyundai Motorstudio Seoul 리트레이스 매거진 북토크", en: "Hyundai Motorstudio Seoul RETRACE Magazine book talk" }, 4, 8),
+        brochurePhoto("hyundai-motorstudio-seoul-01", { ko: "Hyundai Motorstudio Seoul", en: "Hyundai Motorstudio Seoul" }, 5, 8),
+        brochurePhoto("hyundai-motorstudio-seoul-02", { ko: "Hyundai Motorstudio Seoul", en: "Hyundai Motorstudio Seoul" }, 6, 8),
+        brochurePhoto("hyundai-motorstudio-booktalk-05", { ko: "Hyundai Motorstudio Seoul 리트레이스 매거진 북토크", en: "Hyundai Motorstudio Seoul RETRACE Magazine book talk" }, 7, 8, "portrait"),
+        brochurePhoto("hyundai-motorstudio-booktalk-06", { ko: "Hyundai Motorstudio Seoul 리트레이스 매거진 북토크", en: "Hyundai Motorstudio Seoul RETRACE Magazine book talk" }, 8, 8, "portrait"),
       ],
     },
     {
@@ -163,13 +165,31 @@ window.MOVING_IMAGE_PORTFOLIO = {
   projects: [
     {
       key: "hyundai-motorstudio-opening-2025",
-      title: { ko: "Hyundai Motor Studio Seoul Opening Promotion", en: "Hyundai Motor Studio Seoul Opening Promotion" },
+      title: { ko: "Hyundai Motor Studio Seoul", en: "Hyundai Motor Studio Seoul" },
       type: { ko: "SNS 프로모션 필름 · 2025", en: "SNS Promotion Film · 2025" },
       href: "https://www.youtube.com/watch?v=sZ6OwEBDlIw",
       image: {
         src: "assets/video-stills/cropped/hyundai-motorstudio-opening-2025.png",
         alt: { ko: "Hyundai Motor Studio Seoul 오프닝 프로모션의 외관 스틸", en: "Exterior still from the Hyundai Motor Studio Seoul opening promotion" },
       },
+      films: [
+        {
+          title: { ko: "Opening Promotion", en: "Opening Promotion" },
+          href: "https://www.youtube.com/watch?v=sZ6OwEBDlIw",
+          image: {
+            src: "assets/video-stills/cropped/hyundai-motorstudio-opening-2025.png",
+            alt: { ko: "Hyundai Motor Studio Seoul 오프닝 프로모션의 외관 스틸", en: "Exterior still from the Hyundai Motor Studio Seoul opening promotion" },
+          },
+        },
+        {
+          title: { ko: "RETRACE Magazine Book Talk", en: "RETRACE Magazine Book Talk" },
+          href: "https://www.instagram.com/hyundai.motorstudio/reel/DQbIIAnCVrs/",
+          image: {
+            src: "assets/brochure-portfolio/hyundai-motorstudio-booktalk-03.jpg",
+            alt: { ko: "리트레이스 매거진 북토크에서 스텔라를 둘러보는 관람객", en: "Visitors around a Hyundai Stellar at the RETRACE Magazine book talk" },
+          },
+        },
+      ],
     },
     {
       key: "hyundai-motorstudio-christmas-mobility-town-2024",
