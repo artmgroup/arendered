@@ -207,15 +207,5 @@ window.MOVING_IMAGE_PORTFOLIO = {
       // Photo 03 is the film's cover, so the photographs below the film leave it out.
       images: brochurePhotoSeries("olectronica-studio", { ko: "Olectronica Studio", en: "Olectronica Studio" }, 10, [], new Set([3])),
     },
-    {
-      key: "hyundai-motorstudio-christmas-mobility-town-2024",
-      title: { ko: "Hyundai Motor Studio Christmas Mobility Town Project", en: "Hyundai Motor Studio Christmas Mobility Town Project" },
-      type: { ko: "SNS 프로모션 필름 · 2024", en: "SNS Promotion Film · 2024" },
-      href: "https://www.instagram.com/reel/DDtSDTopCWq/",
-      image: {
-        src: "assets/video-stills/cropped/hyundai-motorstudio-christmas-mobility-town-2024.png",
-        alt: { ko: "Hyundai Motor Studio 크리스마스 모빌리티 타운의 컬러 블록 설치 스틸", en: "Colour-block installation still from the Hyundai Motor Studio Christmas Mobility Town project" },
-      },
-    },
   ],
 };
