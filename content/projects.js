@@ -162,26 +162,6 @@ window.BROCHURE_PHOTOGRAPHY_PORTFOLIO = {
 window.MOVING_IMAGE_PORTFOLIO = {
   projects: [
     {
-      key: "qcells-brand-film-2023",
-      title: { ko: "Hanwha Qcells Brand Film", en: "Hanwha Qcells Brand Film" },
-      type: { ko: "브랜드 필름 · 2023", en: "Brand Film · 2023" },
-      href: "https://www.youtube.com/watch?v=Tjz3Y0WCDn0",
-      image: {
-        src: "assets/video-stills/cropped/qcells-brand-film-2023.png",
-        alt: { ko: "Hanwha Qcells 브랜드 필름의 도시 풍경 스틸", en: "City still from the Hanwha Qcells brand film" },
-      },
-    },
-    {
-      key: "house-of-shinsegae-brand-film-2025",
-      title: { ko: "House of Shinsegae Brand Film", en: "House of Shinsegae Brand Film" },
-      type: { ko: "브랜드 필름 · 2025", en: "Brand Film · 2025" },
-      href: "https://www.youtube.com/watch?v=-fMgTB2MsjM",
-      image: {
-        src: "assets/video-stills/cropped/house-of-shinsegae-brand-film-2025.png",
-        alt: { ko: "House of Shinsegae 브랜드 필름의 나무 풍경 스틸", en: "Tree canopy still from the House of Shinsegae brand film" },
-      },
-    },
-    {
       key: "hyundai-motorstudio-opening-2025",
       title: { ko: "Hyundai Motor Studio Seoul Opening Promotion", en: "Hyundai Motor Studio Seoul Opening Promotion" },
       type: { ko: "SNS 프로모션 필름 · 2025", en: "SNS Promotion Film · 2025" },
@@ -199,57 +179,6 @@ window.MOVING_IMAGE_PORTFOLIO = {
       image: {
         src: "assets/video-stills/cropped/hyundai-motorstudio-christmas-mobility-town-2024.png",
         alt: { ko: "Hyundai Motor Studio 크리스마스 모빌리티 타운의 컬러 블록 설치 스틸", en: "Colour-block installation still from the Hyundai Motor Studio Christmas Mobility Town project" },
-      },
-    },
-    {
-      key: "genesis-cheongju-opening-2025",
-      title: { ko: "Genesis Cheongju Opening Video", en: "Genesis Cheongju Opening Video" },
-      type: { ko: "아트 / 아키텍처 필름 · 2025", en: "Art / Architecture Film · 2025" },
-      href: "https://www.youtube.com/watch?v=0CDpbdtQAzY",
-      image: {
-        src: "assets/video-stills/cropped/genesis-cheongju-opening-2025.png",
-        alt: { ko: "Genesis Cheongju 오프닝 영상의 장인 작업 장면 스틸", en: "Craft scene still from the Genesis Cheongju opening video" },
-      },
-    },
-    {
-      key: "house-of-shinsegae-for-artist-2025",
-      title: { ko: "House of Shinsegae for Artist", en: "House of Shinsegae for Artist" },
-      type: { ko: "아트 / 아키텍처 필름 · 2025", en: "Art / Architecture Film · 2025" },
-      href: "https://www.youtube.com/watch?v=HyS7aidJaPE",
-      image: {
-        src: "assets/video-stills/cropped/house-of-shinsegae-for-artist-2025.png",
-        alt: { ko: "House of Shinsegae for Artist 영상의 직조 장면 스틸", en: "Loom still from the House of Shinsegae for Artist film" },
-      },
-    },
-    {
-      key: "national-palace-hwarot-2023",
-      title: { ko: "활옷만개 · 여러 사람의 손길로 완성되다", en: "Blooming Hwarot · Completed by Many Hands" },
-      type: { ko: "뮤지엄 전시 필름 · 2023", en: "Museum Exhibition Film · 2023" },
-      href: "https://www.youtube.com/watch?v=AjRarzbLq1I",
-      image: {
-        src: "assets/video-stills/cropped/national-palace-hwarot-many-hands-owner.png",
-        alt: { ko: "활옷을 만드는 장인의 실과 도구를 담은 전시 필름 스틸", en: "Still of threads and tools from the Blooming Hwarot exhibition film" },
-      },
-    },
-    {
-      key: "national-palace-hwarot-bridal-robes",
-      title: { ko: "활옷만개 · 공주의 활옷 단장", en: "Blooming Hwarot · Bridal Robes of the Joseon Royal Court" },
-      type: { ko: "뮤지엄 전시 필름 · 2023", en: "Museum Exhibition Film · 2023" },
-      href: "https://youtu.be/UzXB32SlFg4?si=N0QGtVblKWgZwJ5s",
-      image: {
-        src: "assets/video-stills/cropped/national-palace-UzXB32SlFg4.jpg",
-        fit: "contain",
-        alt: { ko: "국립고궁박물관 활옷만개 전시 영상 스틸", en: "Still from the National Palace Museum Blooming Hwarot film" },
-      },
-    },
-    {
-      key: "national-palace-hwarot-prologue",
-      title: { ko: "활옷만개 · 프롤로그", en: "Blooming Hwarot · Prologue" },
-      type: { ko: "뮤지엄 전시 필름 · 2023", en: "Museum Exhibition Film · 2023" },
-      href: "https://youtu.be/-Pk4WEJ3gM8?si=yxtaZpPiZNJnY5XD",
-      image: {
-        src: "assets/video-stills/cropped/national-palace--Pk4WEJ3gM8.jpg",
-        alt: { ko: "국립고궁박물관 활옷만개 프롤로그 영상 스틸", en: "Still from the National Palace Museum Blooming Hwarot prologue" },
       },
     },
   ],
