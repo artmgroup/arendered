@@ -242,5 +242,20 @@ window.MOVING_IMAGE_PORTFOLIO = {
       },
       images: brochurePhotoSeries("olectronica-studio", { ko: "Olectronica Studio", en: "Olectronica Studio" }, 10),
     },
+    {
+      key: "builddweller-short-film-2026",
+      title: { ko: "Builddweller", en: "Builddweller" },
+      type: { ko: "숏폼 필름 · 2026", en: "Short-Form Film · 2026" },
+      href: "https://www.youtube.com/shorts/kAGEfvEhUkU",
+      credits: [
+        { label: { ko: "기획", en: "Planning" }, value: "Jeong Heewon, Kong Jisu" },
+        { label: { ko: "촬영", en: "Film" }, value: "Jeong Heewon, Kong Jisu" },
+        { label: { ko: "편집", en: "Edit" }, value: "Jeong Heewon, Kong Jisu" },
+      ],
+      image: {
+        src: "assets/brochure-portfolio/builddweller-short-film.jpg",
+        alt: { ko: "Builddweller 숏폼 영상의 파츠, 집기, 공간 장면", en: "Parts, furniture and a room from the Builddweller short-form film" },
+      },
+    },
   ],
 };
