@@ -1578,7 +1578,7 @@
       : "";
     // Photographs that belong to a film sit under it as extra material.
     const photographs = project.images
-      ? `<div class="portfolio-project__media-row portfolio-video-project__photographs">${project.images
+      ? `<div class="portfolio-project__media-row">${project.images
           .map((asset) => `<figure class="portfolio-media media-frame media-frame--video">${image({ src: asset.src, alt: localizedMediaAlt(asset, title) })}</figure>`)
           .join("")}</div>`
       : "";

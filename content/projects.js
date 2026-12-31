@@ -237,11 +237,10 @@ window.MOVING_IMAGE_PORTFOLIO = {
         { label: { ko: "사운드", en: "Sound" }, value: "Jeong Sewon" },
       ],
       image: {
-        src: "assets/brochure-portfolio/olectronica-studio-03.jpg",
-        alt: { ko: "위에서 본 Olectronica 작업실", en: "Olectronica’s studio seen from above" },
+        src: "assets/video-stills/cropped/olectronica-studio-2026.jpg",
+        alt: { ko: "체육관을 쓰는 Olectronica 작업실 전경", en: "Wide view of Olectronica’s studio in a gymnasium" },
       },
-      // Photo 03 is the film's cover, so the photographs below the film leave it out.
-      images: brochurePhotoSeries("olectronica-studio", { ko: "Olectronica Studio", en: "Olectronica Studio" }, 10, [], new Set([3])),
+      images: brochurePhotoSeries("olectronica-studio", { ko: "Olectronica Studio", en: "Olectronica Studio" }, 10),
     },
   ],
 };
